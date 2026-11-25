@@ -1,0 +1,264 @@
+{
+  "Menu": {
+    "items": [
+      {
+        "PageID": 1,
+        "title": "Dashbard",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><defs><path id='SVGEuPeJeiy' fill='currentColor' d='M10.75 9.5a1.25 1.25 0 1 1 2.5 0a1.25 1.25 0 0 1-2.5 0'/></defs><path fill='currentColor' d='M18.5 3H16a.5.5 0 0 0-.5.5v.059l3.5 2.8V3.5a.5.5 0 0 0-.5-.5'/><use href='#SVGEuPeJeiy' fill-rule='evenodd' clip-rule='evenodd'/><path fill='currentColor' fill-rule='evenodd' d='m20.75 10.96l.782.626a.75.75 0 0 0 .936-1.172l-8.125-6.5a3.75 3.75 0 0 0-4.686 0l-8.125 6.5a.75.75 0 0 0 .937 1.172l.781-.626v10.29H2a.75.75 0 0 0 0 1.5h20a.75.75 0 0 0 0-1.5h-1.25zM9.25 9.5a2.75 2.75 0 1 1 5.5 0a2.75 2.75 0 0 1-5.5 0m2.8 3.75c.664 0 1.237 0 1.696.062c.492.066.963.215 1.345.597s.531.853.597 1.345c.058.43.062.96.062 1.573v4.423h-1.5V17c0-.728-.002-1.2-.048-1.546c-.044-.325-.114-.427-.172-.484s-.159-.128-.484-.172c-.347-.046-.818-.048-1.546-.048s-1.2.002-1.546.048c-.325.044-.427.115-.484.172s-.128.159-.172.484c-.046.347-.048.818-.048 1.546v4.25h-1.5v-4.3c0-.664 0-1.237.062-1.696c.066-.492.215-.963.597-1.345s.854-.531 1.345-.597c.459-.062 1.032-.062 1.697-.062z' clip-rule='evenodd'/><use href='#SVGEuPeJeiy' fill-rule='evenodd' clip-rule='evenodd'/></svg>",
+        "url": "/blue-falcon-admin/dashboard",
+        "addurl": "",
+        "Show": "1"
+      },
+      {
+        "PageID": 2,
+        "title": "Admin User",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path fill='currentColor' d='M10 13a1 1 0 1 0 1 1a1 1 0 0 0-1-1m0-4a1 1 0 1 0 1 1a1 1 0 0 0-1-1m4 0a1 1 0 1 0 1 1a1 1 0 0 0-1-1m7 4a1 1 0 0 0 0-2h-2V9h2a1 1 0 0 0 0-2h-2.18A3 3 0 0 0 17 5.18V3a1 1 0 0 0-2 0v2h-2V3a1 1 0 0 0-2 0v2H9V3a1 1 0 0 0-2 0v2.18A3 3 0 0 0 5.18 7H3a1 1 0 0 0 0 2h2v2H3a1 1 0 0 0 0 2h2v2H3a1 1 0 0 0 0 2h2.18A3 3 0 0 0 7 18.82V21a1 1 0 0 0 2 0v-2h2v2a1 1 0 0 0 2 0v-2h2v2a1 1 0 0 0 2 0v-2.18A3 3 0 0 0 18.82 17H21a1 1 0 0 0 0-2h-2v-2Zm-4 3a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1Zm-3-3a1 1 0 1 0 1 1a1 1 0 0 0-1-1'/></svg>",
+        "url": "/blue-falcon-admin/manage-user",
+        "addurl": "/blue-falcon-admin/addupd-user",
+        "Show": "1"
+      },
+      {
+        "PageID": 3,
+        "title": "Product Master",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 16 16'> <path d='M0 0h16v16H0z' fill='none' /> <g fill='currentColor'> <path d='M9 9a2 2 0 1 1 0 4H3a2 2 0 1 1 0-4zm-6 1a1 1 0 1 0 0 2a1 1 0 0 0 0-2m3 0a1 1 0 1 0 0 2a1 1 0 0 0 0-2m3 0a1 1 0 1 0 0 2a1 1 0 0 0 0-2' /> <path d='m13 11l2 1v1h-2a2 2 0 0 1-2-2V9h1zM6.28 3a1 1 0 0 1 .948.684L8 6l1.447.724a1 1 0 0 1 .553.894V8H2V4a1 1 0 0 1 1-1zM3 4v2h4l-.5-2z' /> </g> </svg>",
+        "url": "#",
+        "addurl": "",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 4,
+            "title": "Manage Type",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 4,
+            "title": "Manage Equipment",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 5,
+            "title": "Manage Manufacturer",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 5,
+            "title": "Manage Category",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 5,
+            "title": "Manage Sub Category",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 8,
+            "title": "Manage Product",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          }
+        ]
+      },
+      {
+        "PageID": 14,
+        "title": "Vendor Master",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <g fill='none'> <path fill='currentColor' d='M21.36 13.01a2.42 2.42 0 1 1-4.85 0a2.42 2.42 0 0 1 4.85 0' opacity='.2' /> <path fill='currentColor' d='M22.7 19.27h-7.53a3.8 3.8 0 0 1 3.76-3.83a3.8 3.8 0 0 1 3.76 3.83' opacity='.2' /> <path stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M21.42 6H2.67m9.58 6H2.67m8.96 6H2.67m18.75-5.06a2.5 2.5 0 0 1-2.49 2.5a2.5 2.5 0 1 1 2.5-2.5' /> <path stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M22.43 18.94a3.5 3.5 0 1 0-7 0' /> </g> </svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 16,
+            "title": "Manage Vendor",
+            "icon": "",
+            "url": "/blue-falcon-admin/manage-vendor",
+            "addurl": "/blue-falcon-admin/addupd-vendor",
+            "Show": "1"        
+          },
+          {
+            "PageID": 16,
+            "title": "Manage Catalogue",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"        
+          },
+          {
+            "PageID": 16,
+            "title": "Manage Order",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"        
+          },
+          {
+            "PageID": 16,
+            "title": "Manage Report",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"        
+          }
+        ]
+      },
+      {
+        "PageID": 14,
+        "title": "E-commerce",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <g fill='none' stroke='currentColor' stroke-linejoin='round' stroke-width='2'> <path d='M5 7h13.79a2 2 0 0 1 1.99 2.199l-.6 6A2 2 0 0 1 18.19 17H8.64a2 2 0 0 1-1.962-1.608z' /> <path stroke-linecap='round' d='m5 7l-.81-3.243A1 1 0 0 0 3.22 3H2m6 18h2m6 0h2' /> </g> </svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 9,
+            "title": "Manage Coupon",
+            "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 2048 2048'> <path d='M0 0h2048v2048H0z' fill='none' /> <path fill='currentColor' d='M624 832q0 36-14 68t-38 56t-56 38t-68 14t-68-14t-56-38t-38-56t-14-68t14-68t38-56t56-38t68-14t68 14t56 38t38 56t14 68m-176 80q33 0 56-23t24-57q0-33-23-56t-57-24q-33 0-56 23t-24 57q0 33 23 56t57 24m512 128q36 0 68 14t56 38t38 56t14 68t-14 68t-38 56t-56 38t-68 14t-68-14t-56-38t-38-56t-14-68t14-68t38-56t56-38t68-14m0 256q33 0 56-23t24-57q0-33-23-56t-57-24q-33 0-56 23t-24 57q0 33 23 56t57 24M842 640h108l-384 768H458zm566-256l640 640l-640 640H0V384zm-53 1152l512-512l-512-512H128v1024zm181-576q26 0 45 19t19 45t-19 45t-45 19t-45-19t-19-45t19-45t45-19' /> </svg>",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 10,
+            "title": "Manage Customers",
+            "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <path fill='currentColor' d='M12 2C6.579 2 2 6.579 2 12s4.579 10 10 10s10-4.579 10-10S17.421 2 12 2m0 5c1.727 0 3 1.272 3 3s-1.273 3-3 3c-1.726 0-3-1.272-3-3s1.274-3 3-3m-5.106 9.772c.897-1.32 2.393-2.2 4.106-2.2h2c1.714 0 3.209.88 4.106 2.2C15.828 18.14 14.015 19 12 19s-3.828-.86-5.106-2.228' /> </svg>",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 11,
+            "title": "Manage Order",
+            "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <g fill='none' stroke='currentColor' stroke-linejoin='round' stroke-width='2'> <path d='M5 7h13.79a2 2 0 0 1 1.99 2.199l-.6 6A2 2 0 0 1 18.19 17H8.64a2 2 0 0 1-1.962-1.608z' /> <path stroke-linecap='round' d='m5 7l-.81-3.243A1 1 0 0 0 3.22 3H2m6 18h2m6 0h2' /> </g> </svg>",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          },
+          {
+            "PageID": 12,
+            "title": "Manage Wishlist",
+            "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <path fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M7 3C4.239 3 2 5.216 2 7.95c0 2.207.875 7.445 9.488 12.74a.99.99 0 0 0 1.024 0C21.126 15.395 22 10.157 22 7.95C22 5.216 19.761 3 17 3s-5 3-5 3s-2.239-3-5-3' /> </svg>",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"
+          }
+        ]
+      },
+      {
+        "PageID": 3,
+        "title": "Reports",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <path fill='currentColor' d='M19 2c-1.65 0-3 1.35-3 3c0 1 .49 1.87 1.24 2.42l-1.92 4.61c-.11-.01-.21-.03-.32-.03c-.46 0-.89.11-1.29.3l-2.02-2.02c.19-.39.3-.82.3-1.29c0-1.65-1.35-3-3-3s-3 1.35-3 3c0 .82.33 1.57.87 2.11l-2.04 4.91c-1.57.09-2.83 1.39-2.83 2.98s1.35 3 3 3s3-1.35 3-3c0-1-.49-1.87-1.24-2.42l1.92-4.61c.11.01.21.03.32.03c.46 0 .89-.11 1.29-.3l2.02 2.02c-.19.39-.3.82-.3 1.29c0 1.65 1.35 3 3 3s3-1.35 3-3c0-.82-.33-1.57-.87-2.11l2.04-4.91C20.74 7.89 22 6.59 22 5s-1.35-3-3-3M5 20c-.55 0-1-.45-1-1s.45-1 1-1s1 .45 1 1s-.45 1-1 1M8 9c0-.55.45-1 1-1s1 .45 1 1s-.45 1-1 1s-1-.45-1-1m7 7c-.55 0-1-.45-1-1s.45-1 1-1s1 .45 1 1s-.45 1-1 1m4-10c-.55 0-1-.45-1-1s.45-1 1-1s1 .45 1 1s-.45 1-1 1' /> </svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1"
+      },
+      {
+        "PageID": 3,
+        "title": "Support Ticket",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <path fill='currentColor' d='M12 2C6.486 2 2 6.486 2 12v4.143C2 17.167 2.897 18 4 18h1a1 1 0 0 0 1-1v-5.143a1 1 0 0 0-1-1h-.908C4.648 6.987 7.978 4 12 4s7.352 2.987 7.908 6.857H19a1 1 0 0 0-1 1V18c0 1.103-.897 2-2 2h-2v-1h-4v3h6c2.206 0 4-1.794 4-4c1.103 0 2-.833 2-1.857V12c0-5.514-4.486-10-10-10' /> </svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1"
+      },
+      {
+        "PageID": 14,
+        "title": "Other Data",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 2048 2048'> <path d='M0 0h2048v2048H0z' fill='none' /> <path fill='currentColor' d='M1024 0q141 0 272 36t245 103t207 160t160 208t103 245t37 272q0 141-36 272t-103 245t-160 207t-208 160t-245 103t-272 37q-141 0-272-36t-245-103t-207-160t-160-208t-103-244t-37-273q0-141 36-272t103-245t160-207t208-160T751 37t273-37m0 1920q123 0 237-32t214-90t182-141t140-181t91-214t32-238q0-123-32-237t-90-214t-141-182t-181-140t-214-91t-238-32q-123 0-237 32t-214 90t-182 141t-140 181t-91 214t-32 238q0 123 32 237t90 214t141 182t181 140t214 91t238 32m597-880l48-144h75l-85 256h-75l-48-144l-48 144h-75l-85-256h75l48 144l48-144h74zm-464-144h75l-85 256h-75l-48-144l-48 144h-75l-85-256h75l48 144l48-144h74l48 144zm-512 0h75l-85 256h-75l-48-144l-48 144h-75l-85-256h75l48 144l48-144h74l48 144z' /> </svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 16,
+            "title": "Manage Blog",
+            "icon": "",
+            "url": "/blue-falcon-admin/manage-blog",
+            "addurl": "/blue-falcon-admin/addup-blog",
+            "Show": "1"        
+          },
+          {
+            "PageID": 16,
+            "title": "Manage Testimonial",
+            "icon": "",
+            "url": "#",
+            "addurl": "#",
+            "Show": "1"        
+          },
+          {
+            "PageID": 16,
+            "title": "Page Meta",
+            "icon": "",
+            "url": "/blue-falcon-admin/manage-page",
+            "addurl": "/blue-falcon-admin/addupd-page",
+            "Show": "1"        
+          }
+        ]
+      },
+      {
+        "PageID": 3,
+        "title": "Visitor Enquiry",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path fill='currentColor' d='M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h16q.825 0 1.413.588T22 6v12q0 .825-.587 1.413T20 20zm8-7L4 8v10h16V8zm0-2l8-5H4zM4 8V6v12z'/></svg>",
+        "url": "/blue-falcon-admin/manage-visitor-enquiry",
+        "addurl": "#",
+        "Show": "1"
+      },
+      {
+        "PageID": 14,
+        "title": "Location Master",
+        "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'> <path d='M0 0h24v24H0z' fill='none' /> <g fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'> <circle cx='12' cy='10' r='3' /> <path d='M12 2a8 8 0 0 0-8 8c0 1.892.402 3.13 1.5 4.5L12 22l6.5-7.5c1.098-1.37 1.5-2.608 1.5-4.5a8 8 0 0 0-8-8' /> </g> </svg>",
+        "url": "#",
+        "addurl": "#",
+        "Show": "1",
+        "MoreItem": [
+          {
+            "PageID": 16,
+            "title": "Manage Country",
+            "icon": "",
+            "url": "/blue-falcon-admin/manage-country",
+            "addurl": "/blue-falcon-admin/addupd-country",
+            "Show": "1"        
+          },
+          {
+            "PageID": 16,
+            "title": "Manage State",
+            "icon": "",
+            "url": "/blue-falcon-admin/manage-state",
+            "addurl": "/blue-falcon-admin/addupd-state",
+            "Show": "1"        
+          },
+          {
+            "PageID": 16,
+            "title": "Manage City",
+            "icon": "",
+            "url": "/blue-falcon-admin/manage-city",
+            "addurl": "/blue-falcon-admin/addupd-city",
+            "Show": "1"        
+          },
+          {
+            "PageID": 16,
+            "title": "Manage Location",
+            "icon": "",
+            "url": "/blue-falcon-admin/manage-location",
+            "addurl": "/blue-falcon-admin/addupd-location",
+            "Show": "1"        
+          }
+        ]
+      }
+    ]
+  }
+}

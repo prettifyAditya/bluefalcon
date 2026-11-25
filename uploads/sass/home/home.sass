@@ -1,0 +1,257 @@
+@import '../_var'
+
+.hero_banner
+    background: url("/images/home/hero_banner.jpg") no-repeat
+    background-size: cover
+    .main_wrapper
+        align-items: center
+        --gap: 120px
+        gap: var(--gap)
+        justify-content: space-between
+        figcaption
+            flex: 1
+            max-width: 490px
+            width: 100%
+            .heading 
+                h1, p
+                    color: $white
+                p
+                    margin-top: 15px
+            .btn_wrap
+                margin-top: 30px
+        .figure-wrapper
+            flex: 0 1 auto
+            max-width: 500px
+            width: 100%
+    .swiper-nav-wrapper
+        margin-top: 40px
+        text-align: center
+        .swiper-nav
+            justify-content: center
+            gap: 15px
+            > *
+                display: inline-block
+                vertical-align: middle
+                box-shadow: none
+            .play-pause-btn
+                border-radius: 0
+                flex: 0 1 auto
+                --btncolor: var(--white)
+                --btnsize: 18px
+                background: transparent
+                width: 0
+                height: var(--btnsize)
+                border-color: transparent transparent transparent var(--btncolor)
+                transition: 100ms all ease
+                cursor: pointer
+                border-style: solid 
+                border-width: calc(var(--btnsize) * 0.5) 0 calc(var(--btnsize) * 0.5) calc(var(--btnsize) * 0.81)
+                &.paused
+                    border-style: double
+                    border-width: 0px 0 0px calc(var(--btnsize) * 0.81)
+            .swiper-prev,.swiper-next
+                color: $white
+                width: 20px
+                height: 20px
+                svg
+                    width: 100%
+                    height: 100%
+            .home-banner-dots
+                display: inline-block
+                width: auto
+                --swiper-pagination-color: var(--white)
+                --swiper-pagination-bullet-inactive-color: var(--white)
+                --swiper-pagination-bullet-inactive-opacity: 0.5
+                --swiper-pagination-bullet-horizontal-gap: 0
+                .swiper-pagination-bullet
+                    &:not(:last-child)
+                        margin-right: 8px
+
+.equipments_sec
+    background: var(--gray)
+    .heading
+        margin-bottom: 50px
+        h2
+            color: $secondary
+    .main_wrapper
+        display: grid
+        grid-template-columns: repeat(6, 1fr)
+        grid-gap: 20px
+        .equip_col
+            width: 100%
+            height: 100%
+            background: $white
+            border: 1px solid #E2E2E2
+            border-radius: 5px
+            padding: 20px 20px 35px
+            text-align: center
+            border-bottom: 3px solid transparent
+            transition: .5s ease
+            &:hover
+                border-bottom-color: $primary
+                box-shadow: 0px 4px 16px #11111A0D
+                figure
+                    overflow: hidden
+                    img
+                        transform: scale(1.1)
+                figcaption
+                    p
+                        color: $primary 
+            figcaption
+                p
+                    transition: .5s ease
+
+.browse_categories
+    background: $white
+    .upper_sec
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: 50px
+        margin-bottom: 50px
+        .heading
+            flex: 0 1 auto
+            h2
+                color: $secondary
+        .swiper-nav
+            flex: 0 1 auto
+            .swiper-prev, .swiper-next
+                flex: 0 1 auto
+                svg
+                    width: 70%
+                    height: 70%
+            .category-fraction
+                flex: 1
+                padding: 0 10px
+                color: $secondary
+                font-size: 14px
+                font-weight: 600
+    .category_slider
+        .category_col
+            display: block
+            width: 100%
+            height: 100%
+            border: 1px solid #E2E2E2
+            border-radius: 5px
+            background: linear-gradient(0deg, #F4F4F3, #FFFFFF)
+            padding: 15px 15px 20px
+            text-align: center
+            &:hover
+                figure
+                    img
+                        transform: scale(1.1)
+                figcaption
+                    p
+                        color: $secondary
+            figure
+                overflow: hidden
+            figcaption
+                p
+                    color: $black
+                    transition: .5s ease
+
+.right_part_banner.banner
+    &::before
+        background: linear-gradient(270deg, #000000, #00000000 60%)
+    .banner-wrapper
+        .heading
+            max-width: 485px
+            margin-left: auto
+            .desc
+                margin: 5px 0 35px
+
+.parts_make
+    background: var(--gray)
+    .upper_sec
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: 50px
+        margin-bottom: 50px
+        .heading
+            flex: 0 1 auto
+            h2
+                color: $secondary
+        .swiper-nav
+            flex: 0 1 auto
+            .swiper-prev, .swiper-next
+                flex: 0 1 auto
+                svg
+                    width: 70%
+                    height: 70%
+            .parts-fraction
+                flex: 1
+                padding: 0 10px
+                color: $secondary
+                font-size: 14px
+                font-weight: 600
+    .parts_slider
+        .parts_col
+            display: block
+            width: 100%
+            height: 105px
+            border: 1px solid #E2E2E2
+            border-radius: 5px
+            background: $white
+            padding: 15px 
+            text-align: center
+            overflow: hidden
+            &:hover
+                img
+                    transform: scale(1.1)
+
+.equip_enquire_sec
+    .main_wrapper
+        align-items: center
+        justify-content: center
+        --gap: 70px
+        gap: var(--gap)
+        figure
+            flex: 0 1 45%
+            max-width: 45%
+            width: 100%
+            border-radius: 10px
+            img
+                border-radius: inherit
+        .colB
+            flex: 1 
+            max-width: calc( 55% - var(--gap) )
+            width: 100%
+            .contact_form
+                .heading
+                    margin-bottom: 25px
+                    h4
+                        font-size: 24px
+                        color: $secondary
+                        font-weight: 600
+                .form
+                    --item: 2
+                    --gaplr: 20px
+                .btn_wrap
+                    margin-top: 30px
+
+.insights_sec
+    padding: 30px 0 110px
+    border-top: 1px solid #00000017 
+    ul
+        display: flex
+        flex-wrap: wrap
+        justify-content: center
+        li
+            flex: 1
+            padding: 15px 60px
+            text-align: center
+            &:not(:last-child)
+                border-right: 1px solid #00000017
+            .icon
+                width: 45px
+                height: 45px
+                margin: 0 auto 10px
+            h6
+                font-size: 16px
+                font-weight: 600
+            p
+                margin-top: 5px
+                color: #666666B2
+                font-size: 14px
+                line-height: 1.3

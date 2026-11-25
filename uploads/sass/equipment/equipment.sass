@@ -1,0 +1,42 @@
+@import '../_var'
+    
+.equipment_listing
+    padding: 25px 0 100px
+    .breadcrumbs
+        margin-bottom: 30px
+    .title
+        display: flex
+        align-items: center
+        justify-content: space-between
+        --gap: 50px
+        gap: var(--gap)
+        margin-bottom: 45px
+        h2
+            font-size: 24px
+            font-weight: 700
+            color: $black
+            span
+                color: $primary
+        .search_wrapper
+            display: flex
+            align-items: center
+            gap: 20px
+            --boxheight: 40px
+            .search_input
+                height: var(--boxheight)
+                border: 1px solid #C0C0C0
+                border-radius: 5px
+                padding: 10px 15px
+                width: 380px
+                font-size: 14px
+                outline: none
+                &::placeholder
+                    color: #00000061
+            .addEquipBtn
+                flex: 0 1 auto
+                gap: 8px
+                height: var(--boxheight)
+    .main_wrapper
+        display: grid
+        grid-template-columns: repeat(4, 1fr)
+        grid-gap: 30px 20px

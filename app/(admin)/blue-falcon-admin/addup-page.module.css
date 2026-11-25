@@ -1,0 +1,625 @@
+.page {
+  min-height: 100%;
+  padding: 22px 26px;
+  background: #edf3f9;
+}
+
+.panel,
+.formCard {
+  width: min(100%, 1480px);
+  margin: 0 auto;
+  padding: 20px 30px 18px;
+  overflow: hidden;
+  border: 1px solid #dfeaf5;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.header,
+.formHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 0 0 18px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid #e3ebf5;
+}
+
+.header h1,
+.formHeader h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.header p,
+.subtitle {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.backButton,
+.headerBack,
+.cancelButton {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 14px;
+  border: 1px solid #dfe5ee;
+  border-radius: 8px;
+  background: #fff;
+  color: #465668;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.form,
+.formCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 640px;
+}
+
+.field label,
+.form :global(.form-group) label,
+.formCard :global(.form-group) label,
+.formCard :global(.block-label) {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea,
+.form input,
+.form select,
+.form textarea,
+.formCard :global(.form-group) input,
+.formCard :global(.form-group) select,
+.formCard :global(.form-group) textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid #dfe5ee;
+  border-radius: 8px;
+  background: #fff;
+  color: #1e293b;
+  font: inherit;
+  font-size: 13px;
+}
+
+.field textarea,
+.form textarea,
+.formCard :global(.form-group) textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus,
+.form input:focus,
+.form select:focus,
+.form textarea:focus,
+.formCard :global(.form-group) input:focus,
+.formCard :global(.form-group) select:focus,
+.formCard :global(.form-group) textarea:focus {
+  border-color: #93c5fd;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.form :global(.form-group-row),
+.formCard :global(.form-group-row) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.form :global(.form-group),
+.formCard :global(.form-group) {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status input {
+  width: 16px;
+  height: 16px;
+  accent-color: #2563eb;
+}
+
+.formActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.submitButton {
+  min-height: 40px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.18);
+}
+
+.submitButton:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.submitButton:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.error,
+.loadError {
+  color: #b91c1c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.uploadRow {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px !important;
+  margin-bottom: 18px;
+}
+
+.uploadColumn {
+  min-width: 0;
+  padding: 14px 14px 12px;
+  border: 1px solid #edf2f7;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.fieldHint {
+  margin: -2px 0 8px;
+  color: #7d8ca2;
+  font-size: 11px;
+}
+
+.fileInput {
+  width: 100%;
+  min-height: 40px;
+  padding: 7px 10px;
+  border: 1px dashed #c9d4e0;
+  border-radius: 8px;
+  background: #fff;
+  color: #475569;
+  font-size: 12px;
+}
+
+.imagePreview,
+.bannerPreview {
+  display: block;
+  max-width: 100%;
+  margin-top: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f1f5f9;
+  object-fit: cover;
+}
+
+.imagePreview {
+  width: 150px;
+  height: 88px;
+}
+
+.bannerPreview {
+  width: min(100%, 320px);
+  height: 96px;
+}
+
+.descriptionGroup {
+  margin: 0 0 16px !important;
+}
+
+.editorFrame {
+  overflow: hidden;
+  border: 1px solid #dfe5ee;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.editorFrame :global(.sun-editor) {
+  border: 0 !important;
+}
+
+.editorFrame :global(.se-toolbar) {
+  border-bottom: 1px solid #edf2f7 !important;
+  background: #f9fbff !important;
+}
+
+.orderStatusRow {
+  display: grid !important;
+  grid-template-columns: minmax(200px, 1fr) minmax(200px, 1fr);
+  align-items: start;
+  gap: 18px;
+  margin-top: 4px;
+}
+
+.fieldBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.inlineLabel {
+  color: #1f2937;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.inlineInput {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid #dfe5ee;
+  border-radius: 8px;
+  background: #fff;
+  color: #1f2937;
+  font-size: 13px;
+}
+
+.statusToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid #dfe5ee;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.statusToggle input {
+  appearance: none;
+  position: relative;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  background: #2563eb;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.statusToggle input:checked::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 2px;
+  width: 6px;
+  height: 12px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.statusToggle span {
+  margin-left: auto;
+  color: #1f2937;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.seoSection {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e8edf4;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.sectionHeading h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.storeSection {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 10px;
+  border-top: 1px solid #ebf0f6;
+}
+
+.storeHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.storeHeaderRow h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.storeHeaderRow p {
+  margin: 5px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.storeTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.storeTab {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #dfe5ee;
+  border-radius: 8px;
+  background: #fff;
+  color: #4b5563;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.storeTabActive {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.storeCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 18px;
+  border: 1px solid #e2eaf5;
+  border-radius: 12px;
+  background: #f9fbff;
+}
+
+.storeActionsInline {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.primaryButton,
+.smallSecondaryButton,
+.dangerButton,
+.tableActionButton,
+.tableDangerButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primaryButton {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #fff;
+}
+
+.smallSecondaryButton {
+  border-color: #dfe5ee;
+  background: #fff;
+  color: #334155;
+}
+
+.dangerButton,
+.tableDangerButton {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.tableActionButton {
+  border-color: #dfe5ee;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.storeListTableWrap {
+  overflow-x: auto;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+}
+
+.storeListTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.storeListTable th,
+.storeListTable td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #edf3f9;
+  color: #334155;
+  font-size: 12px;
+  text-align: left;
+}
+
+.storeListTable thead th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.inlineActions {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+
+  .storeHeaderRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .storeTabs {
+    width: 100%;
+  }
+
+  .storeTab {
+    flex: 1 1 42%;
+  }
+}
+
+.sectionHeading span {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #edf4ff;
+  color: #4d7fe8;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.saveButton {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 10px;
+  background: #2563eb;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.18);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.saveButton:hover {
+  background: #1d4ed8;
+}
+
+.saveButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .panel,
+  .formCard {
+    padding: 18px 18px 16px;
+  }
+
+  .header,
+  .formHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form :global(.form-group-row),
+  .formCard :global(.form-group-row),
+  .uploadRow,
+  .orderStatusRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 12px;
+  }
+
+  .header h1,
+  .formHeader h1 {
+    font-size: 24px;
+  }
+
+  .formActions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .submitButton,
+  .saveButton {
+    width: 100%;
+  }
+}

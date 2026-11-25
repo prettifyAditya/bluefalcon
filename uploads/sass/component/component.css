@@ -1,0 +1,275 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.product_card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #D9D9D9;
+  border-radius: 5px;
+  background: var(--white);
+}
+.product_card:hover .figure {
+  transform: scale(1.1);
+}
+.product_card:hover figcaption .upper_det .proname {
+  color: var(--primary);
+}
+.product_card .wishlistBtn {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+}
+.product_card .wishlistBtn.active svg:not(.close) path {
+  fill-opacity: 1;
+  fill: var(--secondary);
+}
+.product_card .wishlistBtn.active svg.close path {
+  stroke: white;
+}
+.product_card .figure {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 15px;
+  overflow: hidden;
+  position: relative;
+}
+.product_card .figure::before {
+  content: "";
+  display: block;
+  width: 0px;
+  height: 86%;
+  position: absolute;
+  top: 7%;
+  left: 0%;
+  opacity: 0;
+  background: white;
+  box-shadow: 0 0 55px 12px white;
+  transform: skewX(-20deg);
+  z-index: 1;
+}
+.product_card .figure:hover::before {
+  animation: shine 0.4s linear;
+  animation-fill-mode: none;
+}
+.product_card figcaption .upper_det {
+  padding: 20px 15px 25px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1215686275);
+}
+.product_card figcaption .upper_det .proname {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--black);
+  line-height: 1.4;
+  transition: 0.5s ease;
+}
+.product_card figcaption .upper_det .pro_info {
+  margin-top: 20px;
+  display: flex;
+}
+.product_card figcaption .upper_det .pro_info li {
+  padding: 3px 13px;
+}
+.product_card figcaption .upper_det .pro_info li:first-child {
+  border-right: 1px solid rgba(0, 0, 0, 0.1215686275);
+  padding-left: 0;
+}
+.product_card figcaption .upper_det .pro_info li:has(.view_more) {
+  padding: 3px 0;
+}
+.product_card figcaption .upper_det .pro_info li.more {
+  position: relative;
+}
+.product_card figcaption .upper_det .pro_info li.more:hover .more_dropdown {
+  opacity: 1;
+}
+.product_card figcaption .upper_det .pro_info li.more .more_dropdown {
+  position: absolute;
+  z-index: 2;
+  background: var(--white);
+  border-radius: 5px;
+  bottom: 0;
+  width: 200px;
+  height: auto;
+  max-height: 300px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  left: 100%;
+  transform: translate(10px, 0px);
+  transform-origin: bottom;
+  transition: 0.4s ease;
+  pointer-events: none;
+  opacity: 0;
+}
+@media only screen and (max-width: 540px) {
+  .product_card figcaption .upper_det .pro_info li.more .more_dropdown {
+    left: -100%;
+    bottom: 100%;
+    transform: translate(-40%, -10px);
+  }
+}
+.product_card figcaption .upper_det .pro_info li.more .more_dropdown ul {
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 10px;
+}
+.product_card figcaption .upper_det .pro_info li.more .more_dropdown ul li {
+  padding: 0;
+}
+.product_card figcaption .upper_det .pro_info li.more .more_dropdown ul li:first-child {
+  border-right: none;
+}
+.product_card figcaption .upper_det .pro_info li.more .more_dropdown ul li h6, .product_card figcaption .upper_det .pro_info li.more .more_dropdown ul li p {
+  font-size: 12px;
+}
+.product_card figcaption .upper_det .pro_info li h6 {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.5019607843);
+}
+.product_card figcaption .upper_det .pro_info li p {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+}
+.product_card figcaption .upper_det .pro_info li .view_more {
+  border: 1px solid #C8C8C8;
+  font-size: 12px;
+  border-radius: 5px;
+  padding: 4px 8px;
+  color: var(--text);
+  font-weight: 600;
+}
+.product_card figcaption .lower_det {
+  padding: 18px 15px 25px;
+}
+.product_card figcaption .lower_det .price_wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 15px;
+}
+.product_card figcaption .lower_det .price_wrap h5 {
+  font-size: 16px;
+  font-weight: 600;
+}
+.product_card figcaption .lower_det .price_wrap .stock {
+  font-size: 14px;
+  font-weight: 600;
+}
+.product_card figcaption .lower_det .price_wrap .stock.in_stock {
+  color: #33B912;
+}
+.product_card figcaption .lower_det .btn {
+  max-width: 100%;
+  --height: 36px;
+}
+
+.equipment_col {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #D5D5D5;
+}
+.equipment_col:hover figure img {
+  transform: scale(1.1);
+}
+.equipment_col:hover figcaption h6 {
+  color: var(--primary);
+}
+.equipment_col figure {
+  position: relative;
+  padding: 30px;
+  background: #F1F1F1;
+  position: relative;
+}
+.equipment_col figure::before {
+  content: "";
+  display: block;
+  width: 0px;
+  height: 86%;
+  position: absolute;
+  top: 7%;
+  left: 0%;
+  opacity: 0;
+  background: white;
+  box-shadow: 0 0 55px 12px white;
+  transform: skewX(-20deg);
+  z-index: 1;
+}
+.equipment_col figure:hover::before {
+  animation: shine 0.4s linear;
+  animation-fill-mode: none;
+}
+.equipment_col figure img {
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.equipment_col figure .wishlistBtn {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  z-index: 2;
+}
+.equipment_col figure .wishlistBtn.active svg:not(.close) path {
+  fill-opacity: 1;
+  fill: var(--secondary);
+}
+.equipment_col figure .wishlistBtn.active svg.close path {
+  stroke: white;
+}
+.equipment_col figcaption {
+  padding: 15px 20px;
+}
+.equipment_col figcaption h6 {
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.5s ease;
+}
+.equipment_col figcaption .btn_wrap {
+  margin-top: 15px;
+  --btnheight: 32px;
+}
+.equipment_col figcaption .btn_wrap .shopBtn {
+  flex: 1;
+  max-width: 100%;
+  height: var(--btnheight);
+  font-size: 14px;
+}
+.equipment_col figcaption .btn_wrap .deleteBtn {
+  flex: 0 1 auto;
+  width: 56px;
+  height: var(--btnheight);
+  padding: 0 14px;
+  color: #FF6969;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #FF6969;
+  border-radius: 5px;
+  transition: 0.5s ease;
+}
+.equipment_col figcaption .btn_wrap .deleteBtn svg {
+  width: 18px;
+  height: 18px;
+}
+.equipment_col figcaption .btn_wrap .deleteBtn:hover {
+  background: #FF6969;
+  color: var(--white);
+}/*# sourceMappingURL=component.css.map */

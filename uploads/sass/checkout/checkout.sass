@@ -1,0 +1,865 @@
+@import '../_var'
+
+header.header-fit 
+    box-shadow: none
+
+section
+    &:has(.checkout_header)
+        margin-top: var(--headerheight)
+    .checkout_header
+        padding: 15px 0
+        border-bottom: 1px solid #E5E5E5
+        .container
+            position: relative
+        ul
+            text-align: center
+            max-width: 514px
+            margin: auto
+            li
+                display: inline-block
+                vertical-align: middle
+                background: $white
+                position: relative
+                &:not(:last-child)
+                    margin-right: 140px
+                    @include media(540)
+                        margin-right: 3rem
+                    &::before
+                        content: ''
+                        position: absolute
+                        left: calc( 100% + 20px )
+                        bottom: 15%
+                        height: 1px
+                        width: 90px
+                        border: 1px dashed #818181
+                        @include media(540)
+                            width: 20px
+                            left: calc(100% + 10px)
+                a
+                    display: block
+                    text-align: center
+                    font-size: 14px
+                    text-align: center
+                    color: $text
+                    text-transform: uppercase
+                    @include media(540)
+                        font-size: 12px
+                    .icon
+                        height: 28px
+                        width: 28px
+                        margin: 0 auto 16px
+                        border-radius: 50%
+                        display: flex
+                        align-items: center
+                        justify-content: center
+                        background: #CDCDCD
+                        @include media(540)
+                            width: 24px
+                            height: 24px
+                            margin: 0 auto 10px
+                    &.active
+                        color: $primary
+                        .icon
+                            background: $primary
+        .secure_wrap
+            display: flex
+            align-items: center
+            gap: 5px
+            position: absolute
+            right: 0
+            top: 50%
+            transform: translateY(-50%)
+            .icon
+                flex: 0 1 auto
+                width: 36px
+                height: 36px
+                img
+                    object-fit: contain
+            p
+                flex: 1
+                font-size: 14px
+                font-weight: 600
+                text-transform: uppercase
+
+.checkout-main
+    padding: 30px 0 150px
+    .container
+        --container: 1170px
+    .main_wrapper
+        display: flex
+        flex-wrap: wrap
+        align-items: start
+        gap: 40px
+        @include media(768) 
+            gap: 30px
+        @include media(540)
+            gap: 20px
+        .colA
+            flex: 1
+            width: 100%
+            max-width: 100%
+            @include media(768) 
+                flex: 0 1 100%
+                padding-bottom: 20px
+            .sec_title
+                font-size: 20px
+                font-weight: 700
+                margin-bottom: 30px
+            .total_items
+                border: 1px solid #EDEDED
+                background: #EEF9FB
+                border-radius: 5px
+                padding: 17px 26px
+                display: flex
+                align-items: center
+                justify-content: space-between
+                p
+                    color: $black
+                    font-weight: 500
+            .top-nav
+                display: flex
+                align-items: center
+                justify-content: space-between
+                gap: 50px
+                margin-bottom: 25px
+                @include media(991)
+                    gap: 20px
+                @include media(540) 
+                    gap: 15px
+                    flex-wrap: wrap
+                    justify-content: center
+                h6
+                    font-family: $manrope
+                    font-size: 20px
+                    @include media(540) 
+                        flex: 0 1 100%
+                        text-align: center
+                .btn
+                    font-size: 12px
+                    --height: 32px
+                    --padding: 12px
+                    border-radius: 5px
+            .cart_list
+                margin-top: 20px
+                &.address_list
+                    margin-top: 0
+                .empty_cart
+                    padding: 40px 20px
+                    text-align: center
+                    border: 1px solid #F1F1F1
+                    border-radius: 5px
+                    p
+                        font-size: 16px
+                        color: $text
+                        margin-bottom: 20px
+                    .btn
+                        margin: 0 auto
+                .cart_wrap
+                    border: 1px solid #F1F1F1
+                    border-radius: 5px
+                    &:not(:last-child)
+                        margin-bottom: 20px
+                    &.active
+                        .cart_col
+                            background: #F8F8F8
+                            figcaption
+                                .lower_wrap
+                                    .moreDetails
+                                        transform: rotate(180deg)
+                        article
+                            opacity: 1
+                            grid-template-rows: 1fr
+                    .cart_col
+                        cursor: pointer
+                        align-items: start
+                        border: none
+                        border-radius: 0
+                        &:not(:last-child)
+                            margin-bottom: 0
+                        figure, .figure
+                            flex: 0 1 110px
+                            max-width: 110px
+                        .lower_wrap
+                            justify-content: space-between
+                    article
+                        display: grid
+                        grid-template-rows: 0fr
+                        opacity: 0
+                        transition: .5s ease
+                        .article_wrap
+                            overflow: hidden
+                            border-top: 1px solid #EDEDED
+                            transition: .5s ease
+                            .address_details
+                                padding: 25px
+                                h6
+                                    font-weight: 600
+                                .desc
+                                    padding: 10px 0 15px
+                                    max-width: 400px
+                                    p
+                                        font-size: 14px
+                                .lower_wrap
+                                    display: flex
+                                    align-items: center
+                                    justify-content: space-between
+                                    gap: 50px
+                                    p, .changeBtn
+                                        font-size: 14px
+                                    p
+                                        a
+                                            color: $black
+                                            font-weight: 500
+                                    .changeBtn
+                                        color: $primary
+                                        font-weight: 500
+                                        text-transform: uppercase
+                .cart_col
+                    border: 1px solid #F1F1F1
+                    border-radius: 5px
+                    padding: 25px 50px 25px 25px
+                    display: flex
+                    flex-wrap: wrap
+                    gap: 30px
+                    transition: .5s ease
+                    @include media(991)
+                        gap: 20px
+                    @include media(540)
+                        text-align: center
+                        gap: 15px
+                    &:not(:last-child)
+                        margin-bottom: 20px
+                    figure, .figure
+                        display: block
+                        line-height: 0
+                        flex: 0 1 150px
+                        width: 100%
+                        max-width: 150px
+                        @include media(991)
+                            flex: 0 1 100px
+                            max-width: 100px
+                        @include media(768) 
+                            flex: 0 1 120px
+                            max-width: 120px
+                        @include media(540)
+                            margin: 0 auto
+                    figcaption
+                        flex: 1
+                        @include media(540)
+                            flex: 0 1 100%
+                        .top_sec
+                            display: flex
+                            align-items: center
+                            justify-content: space-between
+                            gap: 50px
+                            margin-bottom: 15px
+                            .pro_name
+                                margin-bottom: 0
+                        .pro_name
+                            display: block
+                            font-weight: 500
+                            font-size: 18px
+                            color: $black
+                            margin-bottom: 15px
+                            &:hover
+                                color: $primary
+                        .pro_info
+                            li
+                                display: flex
+                                align-items: center
+                                gap: 9px
+                                &:not(:last-child)
+                                    margin-bottom: 6px
+                                .icon
+                                    flex: 0 1 auto
+                                    width: 22px
+                                    height: 22px
+                                    img
+                                        object-fit: contain
+                                p
+                                    font-size: 14px
+                                    font-weight: 400
+                        .lower_wrap
+                            display: flex
+                            gap: 25px
+                            margin-top: 25px
+                            --height: 34px
+                            @include media(540)
+                                justify-content: center
+                            .quantity_wrap
+                                flex: 1
+                                max-width: 90px
+                                height: var(--height)
+                                display: flex
+                                align-items: center
+                                background: $white
+                                border: 1px solid #B4B1B1
+                                border-radius: 5px 
+                                padding: 10px 8px 
+                                button
+                                    line-height: 1
+                                    flex: 0 1 auto
+                                    width: 14px
+                                    height: 14px
+                                    display: flex
+                                    align-items: center
+                                    justify-content: center
+                                    svg
+                                        width: 100%
+                                        height: 100%
+                                input
+                                    text-align: center
+                                    background: none
+                                    border: none
+                                    outline: none
+                                    flex: 1
+                                    width: 100%
+                                    font-size: 16px
+                                    line-height: 1
+                            .deleteBtn
+                                flex: 0 1 auto
+                                width: 34px
+                                height: 34px
+                                color: #FF6969
+                                display: flex
+                                align-items: center
+                                justify-content: center
+                                border: 1px solid #FF6969
+                                border-radius: 5px
+                                transition: .5s ease
+                                svg
+                                    width: 18px
+                                    height: 18px
+                                &:hover
+                                    background: #FF6969
+                                    color: $white
+                            .choose_option
+                                display: flex
+                                align-items: center
+                                gap: 35px
+                                li
+                                    position: relative
+                                    display: flex
+                                    align-items: center
+                                    gap: 8px
+                                    input
+                                        position: absolute
+                                        top: 0
+                                        left: 0
+                                        right: 0
+                                        bottom: 0
+                                        z-index: 1
+                                        height: 100%
+                                        width: 100%
+                                        appearance: none
+                                        opacity: 0
+                                        &:checked
+                                            ~ .in-bx
+                                                &::before
+                                                    opacity: 1
+                                    .in-bx
+                                        position: relative
+                                        flex: 0 1 auto
+                                        width: 23px 
+                                        height: 23px
+                                        border: 1px solid $primary
+                                        border-radius: 50%
+                                        &::before 
+                                            content: ""
+                                            position: absolute
+                                            top: 50%
+                                            left: 50%
+                                            transform: translate(-50%, -50%)
+                                            width: 60%
+                                            height: 60%
+                                            background: $primary
+                                            border-radius: 50%
+                                            opacity: 0
+                                            transition: .5s ease
+                                    p
+                                        font-size: 14px
+                                        font-weight: 500
+
+                            .moreDetails
+                                flex: 0 1 auto
+                                width: 18px
+                                height: 18px
+                                transition: .5s ease
+                    .price
+                        font-size: 20px
+                        font-weight: 600
+                    .price_wrap
+                        flex: 0 1 auto 
+                        display: flex
+                        flex-direction: column
+                        justify-content: space-between
+                        .lower_wrap
+                            text-align: right
+                            .available_wrap
+                                position: relative
+                                &:hover
+                                    .dropdown
+                                        opacity: 1
+                                >p
+                                    font-size: 14px
+                                    display: flex
+                                    align-items: center
+                                    justify-content: end
+                                    gap: 5px
+                                    margin-bottom: 7px
+                                    cursor: pointer
+                                .dropdown
+                                    position: absolute
+                                    z-index: 2
+                                    background: $white
+                                    border-radius: 5px
+                                    bottom: 0
+                                    width: 200px
+                                    height: auto
+                                    max-height: 300px
+                                    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px
+                                    left: 100%
+                                    transform: translate(10px, 0px)
+                                    transform-origin: bottom
+                                    transition: .4s ease
+                                    pointer-events: none
+                                    opacity: 0
+                                    padding: 15px
+                                    text-align: left
+                                    @include media(540)
+                                        left: -100%
+                                        bottom: 100%
+                                        transform: translate(-40%, -10px)
+                                    p
+                                        font-size: 12px
+                            .stock
+                                background: #D9F7D1
+                                padding: 4px 12px
+                                border-radius: 5px
+                                color: #33B912  
+                                font-size: 14px
+                                text-align: center
+                                font-weight: 600
+                                &.out
+                                    background: #ff69694a
+                                    color: #ff0000
+            .address_wrapper
+                .address_col
+                    position: relative
+                    padding: 30px 15px 
+                    display: flex
+                    gap: 10px
+                    border: 1px solid #F3F3F3
+                    border-radius: 5px
+                    margin-bottom: 25px
+                    @include media(991)
+                        padding: 20px 15px
+                    @include media(540) 
+                        padding: 15px 10px
+                        margin-bottom: 20px
+                    &:has(input:checked)
+                        .in-bx
+                            &::before
+                                opacity: 1
+                    &:not(:last-child)
+                        margin-bottom: 20px
+                    input
+                        position: absolute
+                        left: 0 
+                        top: 0
+                        width: 100%
+                        height: 100%
+                        z-index: 1
+                        opacity: 0
+                    .chk-box
+                        flex: 0 1 auto
+                        position: relative
+                        --circle: 18px
+                        @include media(540)
+                            --circle: 16px
+                        .in-bx
+                            width: var(--circle)
+                            height: var(--circle)
+                            border: 1px solid $secondary
+                            border-radius: 50%
+                            position: relative
+                            &::before
+                                content: ""
+                                position: absolute
+                                left: 2px
+                                top: 2px
+                                width: calc( var(--circle) - 6px )
+                                height: calc( var(--circle) - 6px )
+                                background: $secondary 
+                                border-radius: 50%
+                                opacity: 0
+                                transition: .5s ease
+                    .content
+                        flex: 1
+                        .name
+                            font-family: $manrope
+                            font-size: 18px
+                            font-weight: 500
+                            line-height: 1
+                            padding-bottom: 10px
+                            @include media(540) 
+                                font-size: 16px
+                        .address
+                            font-size: 14px
+                            color: $text
+                            max-width: 80%
+                            line-height: 1.4
+                            @include media(540) 
+                                max-width: 100%
+                                font-size: 14px
+                                line-height: 1.2
+                        .contact
+                            display: flex
+                            align-items: center
+                            justify-content: space-between
+                            padding-top: 20px
+                            position: relative
+                            z-index: 1
+                            .mob
+                                vertical-align: middle
+                                color: $text
+                                font-size: 14px
+                                @include media(540) 
+                                    font-size: 12px
+                                a
+                                    color: $black
+                            .btn_wrap
+                                display: flex
+                                align-items: center
+                                gap: 20px
+                                @include media(540) 
+                                    gap: 10px
+                                .remove, .edit
+                                    color: $secondary
+                                    font-size: 14px
+                                    text-transform: uppercase
+                                    @include media(540) 
+                                        font-size: 12px
+            .payment_wrapper
+                display: flex
+                gap: 25px
+                margin-bottom: 50px
+                .payment_col
+                    position: relative
+                    width: 220px
+                    padding: 25px 20px
+                    background: #F3F3F3
+                    border-radius: 5px
+                    --circle: 18px
+                    display: flex
+                    align-items: center
+                    gap: 13px
+                    &:has(input:checked)
+                        .in-bx
+                            border-color: $primary
+                            &::before
+                                opacity: 1
+                        span
+                            color: $black
+                    input
+                        position: absolute
+                        left: 0 
+                        top: 0
+                        width: 100%
+                        height: 100%
+                        z-index: 1
+                        opacity: 0
+                    .in-bx
+                        flex: 0 1 auto
+                        width: var(--circle)
+                        height: var(--circle)
+                        border: 1px solid $text
+                        border-radius: 50%
+                        position: relative
+                        &::before
+                            content: ""
+                            position: absolute
+                            left: 2px
+                            top: 2px
+                            width: calc( var(--circle) - 6px )
+                            height: calc( var(--circle) - 6px )
+                            background: $primary 
+                            border-radius: 50%
+                            opacity: 0
+                            transition: .5s ease
+                    span
+                        flex: 1
+                        display: block
+                        color: $text
+                        font-weight: 500
+                        transition: .5s ease
+            .payment_wrap
+                border: 1px solid #F1F1F1
+                border-radius: 5px
+                &:not(:last-child)
+                    margin-bottom: 50px
+                &.active
+                    .payment_col
+                        background: #F8F8F8
+                        .lower_wrap
+                            .moreDetails
+                                transform: rotate(180deg)
+                    article
+                        opacity: 1
+                        grid-template-rows: 1fr
+                .payment_col
+                    cursor: pointer
+                    padding: 25px 50px 25px 25px
+                    transition: .5s ease
+                    h6
+                        font-weight: 600
+                    .desc
+                        padding: 10px 0 15px
+                        max-width: 400px
+                        p
+                            font-size: 14px
+                    .lower_wrap
+                        display: flex
+                        align-items: center
+                        justify-content: space-between
+                        gap: 50px
+                        p
+                            font-size: 14px
+                            a
+                                color: $black
+                                font-weight: 500
+                        .moreDetails
+                            transition: .5s ease
+                article
+                    display: grid
+                    grid-template-rows: 0fr
+                    opacity: 0
+                    transition: .5s ease
+                    .article_wrap
+                        overflow: hidden
+                        border-top: 1px solid #EDEDED
+                        transition: .5s ease
+                        .product_wrap
+                            padding: 25px
+                            h6
+                                font-weight: 600
+                                margin-bottom: 20px
+                            .product_grid
+                                display: grid
+                                grid-template-columns: repeat(2, 1fr)
+                                grid-gap: 18px
+                                .product_col
+                                    border: 1px solid #F3F3F3
+                                    padding: 12px
+                                    border-radius: 5px
+                                    display: flex
+                                    align-items: center
+                                    gap: 15px
+                                    &:hover
+                                        figcaption
+                                            .title
+                                                color: $primary
+                                    .figure
+                                        flex: 0 1 72px
+                                        display: block
+                                        line-height: 0
+                                        width: 72px
+                                        height: auto
+                                        padding: 8px
+                                    figcaption
+                                        flex: 1
+                                        .title
+                                            display: block
+                                            width: 100%
+                                            font-weight: 400
+                                            line-height: 1.4
+                                            transition: .5s ease
+                                        p
+                                            font-size: 14px
+                                            color: $black
+                                            margin-top: 8px
+                                            font-weight: 500
+                                    
+                    
+
+        .colB
+            flex: 0 1 auto
+            width: 400px
+            // padding: 20px
+            // border-left: 1px solid #F3F3F3
+            @include media(1280)
+                width: 360px
+            @include media(991)
+                width: 320px
+            @include media(768) 
+                width: 100%
+                flex: 0 1 100%
+                border-left: none
+                border-top: 1px solid #F3F3F3
+                padding: 30px 10px 20px
+            @include media(540)
+                padding: 25px 10px 20px
+            .coupon_section
+                h6
+                    font-weight: 600
+                    font-size: 16px
+                    margin-bottom: 10px
+                .coupon_wrap
+                    width: 100%
+                    display: flex
+                    flex-wrap: wrap
+                    align-items: center
+                    gap: 15px
+                    @include media(991)
+                        justify-content: space-between
+                    .form-group
+                        flex: 1
+                    .btn
+                        flex: 0 1 auto
+                        --height: 36px
+                        border-radius: 5px
+                        letter-spacing: 2px
+                        text-transform: uppercase
+            .product_wrapper
+                padding-bottom: 40px
+                border-bottom: 1px solid #D3D3D3
+                margin-bottom: 25px
+            .product_col
+                display: flex
+                align-items: start
+                gap: 20px
+                &:not(:last-child)
+                    margin-bottom: 25px
+                figure
+                    flex: 0 1 auto
+                    width: 100%
+                    max-width: 95px
+                    height: 85px
+                    border-radius: 5px
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    img
+                        border-radius: inherit
+                figcaption
+                    flex: 1
+                    padding-top: 10px
+                    h6
+                        font-family: $manrope
+                        font-weight: 500
+                        font-size: 14px
+                        color: $text
+                    .price_wrap
+                        display: flex
+                        align-items: center
+                        gap: 10px
+                        margin-top: 10px
+                        @include media(540)
+                            gap: 15px
+                        p
+                            font-weight: 400
+                            font-size: 14px
+                        .sp
+                            color: $black
+                        .mrp
+                            text-decoration: line-through
+            .total_products
+                font-size: 14px
+                font-weight: 500
+                color: $black
+            .checkout-list-wrap
+                margin-top: 40px
+                @include media(540)
+                    margin-top: 30px
+                &.shipping-total
+                    margin-top: 15px
+                .checkout-list
+                    li
+                        display: flex
+                        align-items: center
+                        justify-content: space-between
+                        &:not(:last-child)
+                            margin-bottom: 14px
+                        &.green
+                            span
+                                color: $green
+                        &.red
+                            span
+                                color: $red
+                        *
+                            font-size: 14px
+                            line-height: 18px
+                            color: $text
+                .total_amount
+                    border-top: 1px solid #D3D3D3
+                    display: flex
+                    align-items: center
+                    justify-content: space-between
+                    padding: 9px 0
+                    margin: 22px 0
+                    p
+                        color: $black
+                        font-weight: 500
+                .btn
+                    max-width: 100%
+                    --height: 47px
+                .warranty_info
+                    display: flex
+                    margin-top: 25px
+                    li
+                        display: flex
+                        align-items: center
+                        gap: 8px
+                        padding-top: 5px
+                        padding-bottom: 5px
+                        &:first-child
+                            padding-right: 18px
+                            border-right: 1px solid #D5D5D5
+                        &:last-child
+                            padding-left: 18px
+                        .icon
+                            flex: 0 1 auto
+                            width: 22px
+                            height: 22px
+                        p
+                            flex: 1
+                            font-weight: 500
+                            color: $primary
+
+    .bottom-wrapper
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: 40px
+        margin-top: 55px
+        @include media(768) 
+            flex-wrap: wrap
+            margin-top: 40px
+            justify-content: end
+            gap: 25px
+        @include media(540)
+            margin-top: 30px
+        .bank-list
+            display: flex
+            gap: 8px
+            @include media(768) 
+                flex: 0 1 100%
+            @include media(540)
+                flex-wrap: wrap
+            li
+                display: inline-block
+                vertical-align: middle
+                line-height: 0
+                flex: 0 1 auto
+                width: 50px
+                @include media(991)
+                    width: 45px
+                img
+                    height: auto
+                    object-fit: cover
+        .need-help
+            @include media(540)
+                font-size: 14px
+            &:hover
+                color: $secondary
+                transform: translateX(5px)

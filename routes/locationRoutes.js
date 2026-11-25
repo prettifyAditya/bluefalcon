@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const locationController = require("../API/locationController");
+const verifyToken = require("../middleware/verifyToken");
+router.get("/all-locations", verifyToken, locationController.getAllLocations);
+router.get("/fill-location-data", verifyToken, locationController.getLocationById);
+router.post("/save-or-update-location", verifyToken, locationController.saveOrUpdateLocation);
+router.patch("/update-active-status", verifyToken, locationController.updateActiveStatus);
+router.delete("/delete-location/:LocationID", verifyToken, locationController.deleteLocation);
+router.get("/all-location-dropdown", verifyToken, locationController.getAllLocationDropDown);
+module.exports = router;

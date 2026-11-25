@@ -1,0 +1,66 @@
+@keyframes shine {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+.equipment_listing {
+  padding: 25px 0 100px;
+}
+.equipment_listing .breadcrumbs {
+  margin-bottom: 30px;
+}
+.equipment_listing .title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  --gap: 50px;
+  gap: var(--gap);
+  margin-bottom: 45px;
+}
+.equipment_listing .title h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--black);
+}
+.equipment_listing .title h2 span {
+  color: var(--primary);
+}
+.equipment_listing .title .search_wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  --boxheight: 40px;
+}
+.equipment_listing .title .search_wrapper .search_input {
+  height: var(--boxheight);
+  border: 1px solid #C0C0C0;
+  border-radius: 5px;
+  padding: 10px 15px;
+  width: 380px;
+  font-size: 14px;
+  outline: none;
+}
+.equipment_listing .title .search_wrapper .search_input::-moz-placeholder {
+  color: rgba(0, 0, 0, 0.3803921569);
+}
+.equipment_listing .title .search_wrapper .search_input::placeholder {
+  color: rgba(0, 0, 0, 0.3803921569);
+}
+.equipment_listing .title .search_wrapper .addEquipBtn {
+  flex: 0 1 auto;
+  gap: 8px;
+  height: var(--boxheight);
+}
+.equipment_listing .main_wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 30px 20px;
+}/*# sourceMappingURL=equipment.css.map */
