@@ -3173,6 +3173,10 @@ div:has(> .product-not-found) {
   fill: var(--primary) !important;
 }
 
+.iti__country-name {
+  font-size: 14px;
+}
+
 header {
   position: fixed;
   top: 0;

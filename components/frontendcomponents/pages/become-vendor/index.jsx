@@ -3,6 +3,7 @@ import GetDiscovered from "./GetDiscovered";
 import Network from "./Network";
 import HowItWorks from "./HowItWorks";
 import "../../../../uploads/sass/vendor/vendor.css";
+import TrustedVendors from "./TrustedVendors";
 
 export default function BecomeVendorPage() {
   return (
@@ -11,6 +12,7 @@ export default function BecomeVendorPage() {
       <GetDiscovered />
       <HowItWorks />
       <Network />
+      <TrustedVendors />
     </main>
   );
 }

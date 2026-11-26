@@ -25,7 +25,7 @@ function TextInput({
   id,
   onChange,
   value = "",
-  placeholder = "",
+  placeholder = null,
   required = false,
   error = "",
 }) {
@@ -87,7 +87,7 @@ function TelInput({
   onChange,
   onBlur,
   value = "",
-  placeholder = "",
+  placeholder = null,
   required = false,
   error = "",
   maxLength = 14,
@@ -95,13 +95,25 @@ function TelInput({
   const inputRef = useRef(null);
   const itiRef = useRef(null);
 
-  // keep latest callbacks without re-initialising the plugin on every render
+  const [isActive, setIsActive] = useState(() => extractNational(value) !== "");
+  const [isValid, setIsValid] = useState(() => extractNational(value) !== "");
+
+  // keep latest callbacks and value without re-initialising the plugin on every render
   const onChangeRef = useRef(onChange);
   const onBlurRef = useRef(onBlur);
+  const valueRef = useRef(value);
   useEffect(() => {
     onChangeRef.current = onChange;
     onBlurRef.current = onBlur;
-  }, [onChange, onBlur]);
+    valueRef.current = value;
+  }, [onChange, onBlur, value]);
+
+  const handleDomValidity = useCallback((e) => {
+    const raw = (e.currentTarget?.value || "").replace(/\D/g, "");
+    const valid = raw !== "";
+    setIsValid(valid);
+    setIsActive(valid);
+  }, []);
 
   // ---- init plugin once ----
   useEffect(() => {
@@ -130,11 +142,19 @@ function TelInput({
       });
       itiRef.current = iti;
 
+      const updateValidity = () => {
+        const valid = inputEl.value.replace(/\D/g, "") !== "";
+        setIsValid(valid);
+        setIsActive(valid);
+        inputEl.classList.toggle("valid", valid);
+      };
+
       const emit = (handler) => {
         const dialCode = iti.getSelectedCountryData()?.dialCode || "";
         const raw = inputEl.value.replace(/\D/g, "");
         const full = raw ? `+${dialCode}-${raw}` : "";
-        if (handler) handler({ target: { name, id, value: full } });
+        const target = { name, id, value: full };
+        if (handler) handler({ target, currentTarget: target });
       };
 
       const handleInput = () => {
@@ -145,6 +165,7 @@ function TelInput({
           raw = raw.slice(dialCode.length);
         }
         inputEl.value = raw;
+        updateValidity();
         emit(onChangeRef.current);
       };
 
@@ -156,18 +177,26 @@ function TelInput({
         emit(onChangeRef.current);
       };
 
-      const handleBlur = () => emit(onBlurRef.current);
+      const handleFocus = () => updateValidity();
+
+      const handleBlur = () => {
+        updateValidity();
+        emit(onBlurRef.current);
+      };
 
       inputEl.addEventListener("input", handleInput);
       inputEl.addEventListener("countrychange", handleCountryChange);
+      inputEl.addEventListener("focus", handleFocus);
       inputEl.addEventListener("blur", handleBlur);
 
       // push initial value (if any) into the field
-      syncFromValue(inputEl, value);
+      syncFromValue(inputEl, valueRef.current, iti);
+      updateValidity();
 
       cleanup = () => {
         inputEl.removeEventListener("input", handleInput);
         inputEl.removeEventListener("countrychange", handleCountryChange);
+        inputEl.removeEventListener("focus", handleFocus);
         inputEl.removeEventListener("blur", handleBlur);
         iti.destroy();
         itiRef.current = null;
@@ -185,11 +214,20 @@ function TelInput({
   useEffect(() => {
     if (inputRef.current)
       syncFromValue(inputRef.current, value, itiRef.current);
+    const hasVal = extractNational(value) !== "";
+    setIsActive(hasVal);
+    setIsValid(hasVal);
   }, [value]);
 
+  // toggle `.valid` directly on DOM so React never overwrites `iti__tel-input`
+  useEffect(() => {
+    if (inputRef.current) {
+      inputRef.current.classList.toggle("valid", isValid);
+    }
+  }, [isValid]);
+
   return (
-    // always "active": the dial code is always visible, so the label must stay floated
-    <div className={`form-group active ${classname}`}>
+    <div className={`form-group ${isActive ? "active" : ""} ${classname}`}>
       <input
         type="tel"
         ref={inputRef}
@@ -200,6 +238,9 @@ function TelInput({
         maxLength={maxLength}
         className="form-control"
         defaultValue=""
+        onFocus={handleDomValidity}
+        onInput={handleDomValidity}
+        onBlur={handleDomValidity}
       />
       {label && <label htmlFor={id}>{label}</label>}
       {error && <p className="error">{error}</p>}
@@ -207,10 +248,19 @@ function TelInput({
   );
 }
 
+function extractNational(value) {
+  if (!value) return "";
+  const str = String(value);
+  if (str.includes("-")) {
+    return str.split("-").slice(1).join("").replace(/\D/g, "");
+  }
+  return str.replace(/\D/g, "");
+}
+
 /* "+91-9876543210" -> "9876543210" shown in the field.
    Only touches the DOM when it actually differs, so typing is never interrupted. */
 function syncFromValue(inputEl, value, iti) {
-  const national = value ? String(value).split("-").slice(1).join("") : "";
+  const national = extractNational(value);
   if (inputEl.value.replace(/\D/g, "") === national) return;
   inputEl.value = national;
 
@@ -218,7 +268,7 @@ function syncFromValue(inputEl, value, iti) {
   if (
     iti &&
     value &&
-    value.startsWith("+") &&
+    String(value).startsWith("+") &&
     typeof iti.setNumber === "function"
   ) {
     iti.setNumber(String(value).replace("-", ""));
