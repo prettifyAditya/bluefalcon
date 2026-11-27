@@ -1,23 +1,32 @@
 @import '../_var'
 
-.blog_listing.hero_banner
-    .banner-wrapper
-        .heading
-            max-width: 460px
+.blog_banner
+    padding: 140px 0 120px
+    background: linear-gradient(90deg, #022274, #3055B1)
+    .heading
+        text-align: center
+        max-width: 420px
+        margin: 0 auto
+        h1
+            font-size: 40px
+            font-weight: 700
+            color: $white
+        p
+            color: #FFFFFFB2
+            font-weight: 400
 
-.blogs_list_sec
-    background: #f5ebd75c
-    padding: 60px 0 100px
+.blog_listing_sec
+    padding-bottom: 120px
     .main_wrapper
         width: 100%
         display: grid
         grid-template-columns: repeat(3, 1fr)
-        grid-gap: 30px
+        grid-gap: 40px 30px
         @include media(991)
             grid-template-columns: repeat(2, 1fr)
-            grid-gap: 25px
+            grid-gap: 35px 25px
         @include media(768)
-            grid-gap: 20px 
+            grid-gap: 30px 20px
         @include media(540)
             grid-template-columns: repeat(1, 1fr)
 
@@ -27,14 +36,14 @@
     height: 100%
     background: $white
     border-radius: 10px
-    box-shadow: 0 0px 10px #959da533
+    box-shadow: 0px 8px 24px 0 #959DA533
     &:hover
         figure
             img
                 transform: scale(1.1)
         figcaption
             h6
-                color: $secondary
+                color: $primary
     figure
         line-height: 0
         height: 270px
@@ -47,52 +56,44 @@
     figcaption
         padding: 25px 20px
         h6
-            font-family: $manrope
             font-size: 18px
-            font-weight: 500
+            font-weight: 600
             color: $black
             line-height: 1.3
             margin-bottom: 20px
-            transition: .5s ease
+            @include line-clamp(2)
+            transition: .6s ease
             @include media(768)
                 font-size: 18px
         p
             color: $text
             line-height: 1.3
 
-.banner
-    &.blog-detail-banner
-        .bg
-            height: calc(100vh - var(--headerfixed))
-            @include media(768)
-                height: 80vh
-            .banner-wrapper
-                top: unset
-                bottom: 20%
-                translate: 0 20%
-                @include media(540)
-                    bottom: 30%
-                    translate: 0 30%
-                .container
-                    position: relative
-                    .content
-                        max-width: 700px
-                        p
-                            color: $white
-                            font-weight: 400
-                            margin-bottom: 20px
-                        h1
-                            font-family: $manrope
-                            text-transform: capitalize
-                            font-weight: 500
-                            font-size: 32px
-                            color: $white
+// Banner Details
+
+.blog_details_banner.banner
+    &::before
+        background: linear-gradient(0deg, #000000 0%, #00000000 40%)
+    .banner-wrapper
+        top: unset
+        bottom: 20%
+        translate: 0 20%
+        .heading
+            max-width: 500px
+            line-height: 1.3
+            p
+                color: #FFFFFFB2
+                margin: 0 0 20px
+            h1
+                font-size: 32px
+                font-weight: 600
+                color: $white
 
 .blog_overview 
     .main_wrapper
         display: flex
         justify-content: center
-        --gap: 70px
+        --gap: 100px
         gap: var(--gap)
         .colA
             flex: 1 
@@ -102,37 +103,53 @@
             flex: 0 1 auto
             max-width: 380px
             width: 100%
-            .contact_form
-                background: #FFF
+            .enquire_form
+                position: sticky
+                top: var(--headerheight)
+                width: 100%
+                padding: 35px 40px 
+                background: $white
+                box-shadow: 0px 2px 8px 0 #63636333
+                border-radius: 10px
+                .form
+                    // --labelfontbefore: 14px
+                    // --labelfontafter: 12px
+                .heading
+                    max-width: 270px
+                    text-align: center
+                    margin: 0 auto 40px
+                    h3
+                        font-size: 20px
+                        font-weight: 600
+                .form-grid
+                    --gaptb: 28px
+                .submit-grp
+                    margin-top: 30px 
+                    .btn
+                        margin: 0 auto
 
 .more_blogs_sec 
-    background: linear-gradient(0deg, #FFF7E600, #FFF7E6)
-    .heading
-        text-align: center
+    padding-bottom: 100px
+    .upper_sec
+        display: flex
+        align-items: center
+        justify-content: center
+        position: relative
         margin-bottom: 50px
+        .secondary-border
+            position: absolute
+            right: 0
+            top: 50%
+            transform: translateY(-50%)
+            gap: 15px
+    .heading
+        width: 100%
+        text-align: center
+        h3
+            font-weight: 600
     .main_wrapper
         position: relative
         .more_slider
-            max-width: 97%
             padding: 5px
             .blogs_col
-                box-shadow: 0 0px 6px #959da533
-
-.blog-detail-secA
-    .website-content
-        max-width: 800px
-        margin: 0 auto
-        h1, h2, h3, h4, h5, h6
-            text-transform: none
-
-.more-blogs
-    .heading
-        text-align: center
-        margin-bottom: 50px
-    .main_wrapper
-        position: relative
-        .more-swiper
-            max-width: 97%
-
-.blog_overview
-    background: #f5ebd75c
+                box-shadow: 0 0px 10px #959da533

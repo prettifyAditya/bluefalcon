@@ -1659,65 +1659,6 @@ img, video {
   translate: 0 -50%;
   z-index: 2;
 }
-.banner .banner-wrapper h1 {
-  font-family: var(--manrope);
-  font-size: 60px;
-  line-height: 1.2;
-  letter-spacing: 5%;
-  text-transform: uppercase;
-  color: var(--white);
-}
-@media only screen and (max-width: 1280px) {
-  .banner .banner-wrapper h1 {
-    font-size: 44px;
-  }
-}
-@media only screen and (max-width: 991px) {
-  .banner .banner-wrapper h1 {
-    font-size: 38px;
-  }
-}
-@media only screen and (max-width: 768px) {
-  .banner .banner-wrapper h1 {
-    font-size: 34px;
-  }
-}
-@media only screen and (max-width: 540px) {
-  .banner .banner-wrapper h1 {
-    font-size: 28px;
-    line-height: 1.3;
-  }
-}
-.banner .banner-wrapper h2 {
-  font-size: 36px;
-  line-height: 1.1;
-  color: var(--white);
-}
-@media only screen and (max-width: 991px) {
-  .banner .banner-wrapper h2 {
-    font-size: 32px;
-  }
-}
-@media only screen and (max-width: 768px) {
-  .banner .banner-wrapper h2 {
-    font-size: 28px;
-  }
-}
-@media only screen and (max-width: 540px) {
-  .banner .banner-wrapper h2 {
-    font-size: 24px;
-  }
-}
-.banner .banner-wrapper p {
-  color: var(--white);
-  line-height: 1.4;
-  margin-top: 10px;
-}
-@media only screen and (max-width: 768px) {
-  .banner .banner-wrapper p {
-    line-height: 1.2;
-  }
-}
 
 .swiper-slide {
   height: auto !important;
