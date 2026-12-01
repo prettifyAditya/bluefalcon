@@ -3,6 +3,7 @@ import Image from "next/image";
 import Button from "../atoms/Button";
 import Overlay from "./Overlay";
 import EquipmentPop from "../molecules/EquipmentPop";
+import LoginPop from "./LoginPop";
 
 export default function Footer() {
   return (
@@ -236,6 +237,7 @@ export default function Footer() {
       </footer>
       <Overlay />
       <EquipmentPop />
+      <LoginPop />
     </>
   );
 }

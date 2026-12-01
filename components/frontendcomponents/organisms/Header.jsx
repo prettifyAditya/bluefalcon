@@ -148,7 +148,7 @@ export default function Header() {
                   </div>
                 </button>
               </li>
-              <li className="myAccount">
+              <li className="myAccount" onClick={() => openModal("loginPop")}>
                 <button type="button">
                   <div className="icon">
                     <svg

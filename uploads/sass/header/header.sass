@@ -834,226 +834,430 @@ footer
                             width: 100%
                             height: 100%
 
-.model.login-pop
+.login-pop.model
+    max-width: 1060px
+    background: $white
+    height: 600px
+    // max-height: 600px
     top: 50%
     left: 50%
-    max-width: 450px
-    height: fit-content
-    max-height: 90vh
-    border-radius: 220px 220px 0 0
-    transform: translate(-50%, 100vh)
-    transition: .8s ease
-    z-index: 10
     overflow-y: auto
-    @include scrollbar($width: 0)
-    @include media(540) 
-        max-width: 100%
-        height: 100%
-        max-height: 100%
-        border-radius: 0
+    transform: translate(-50%,100vh)
+    transition: .7s ease
+    @include scrollbar($width: 4px, $color: $primary)
     &.is-open
-        transform: translate(-50%, -50%)
+        transform: translate(-50%,-50%)
+    @include media(1280)
+        max-width: 900px
+    @include media(991)
+        max-width: 750px
+        height: 530px
+    @include media(768)
+        max-width: 460px
+    @include media(540)
+        height: 100%
     .close
-        top: 17px
-        right: 22px
-        z-index: 2
-        svg
-            width: 20px
+        &:not(.btn)
+            top: 25px
+            right: 25px
+            @include media(675)
+                top: 20px
+                right: 20px
             path
-                stroke: $white !important
-                stroke-width: 2 !important
-                @include media(540) 
-                    stroke: $black !important
-    &.enquire-pop-up
-        .contact_form 
-            background: none
-        .model-body
-            padding: 100px 40px 40px
-            height: auto
-            display: flex
-            flex-direction: column
-            position: relative
-            display: none
-            @include media(540)
-                margin-top: 40px
-                padding: 0 20px 40px
-            &.active
-                display: block
-            .title
-                text-align: center
-                h4
-                    font-weight: 400
-                    font-size: 20px
-                    letter-spacing: 20%
-                    text-transform: uppercase
-            .icon
-                display: block
-                line-height: 0
-                position: absolute
-                top: 24px
-                left: 50%
-                transform: translateX(-50%)
-                width: 74px
-                height: auto
-                @include media(540) 
-                    position: static
-                    margin: 0 auto 40px
-                    transform: none
-                img,svg
-                    width: 100%
-                    height: 100%
-                    path 
-                        fill: #000
-            .form
-                margin: 28px 0 0
-                .form-grid
-                    --gaptb: 20px
-                .btn_wrap
-                    margin-top: 20px
-                .btn
-                    margin-top: 0
-                    // margin-top: 40px
-                    max-width: 100%
+                stroke: $black
     .model-body
-        padding: 150px 40px 40px
-        height: auto
         display: flex
-        flex-direction: column
-        position: relative
-        display: none
-        @include media(540)
-            margin-top: 40px
-            padding: 0 20px 40px
-        &.active
-            display: block
-        .title
-            text-align: center
-            h4
-                font-weight: 400
-                font-size: 20px
-                letter-spacing: 20%
-                text-transform: uppercase
-        .icon
-            display: block
-            line-height: 0
-            position: absolute
-            top: 55px
-            left: 50%
-            transform: translateX(-50%)
-            width: 60px
-            height: auto
-            @include media(540) 
-                position: static
-                margin: 0 auto 40px
-                transform: none
-            img,svg
+        flex-wrap: wrap
+        height: 100%
+        .colA
+            flex: 0 1 55%
+            max-width: 55%
+            width: 100%
+            @include media(991)
+                flex: 0 1 50%
+                max-width: 50%
+            @include media(768)
+                display: none
+            .bg_wrapper
+                position: relative
                 width: 100%
                 height: 100%
-                path 
-                    fill: #000
-        .form
-            padding: 40px 0
-            .btn
-                margin-top: 40px
-                max-width: 100%
-        .split-sec
-            overflow: hidden
-            p
-                text-align: center
-                position: relative
-                width: fit-content
-                margin: 0 auto
-                color: $text
-                @include font(500)
-                &::before,&::after
-                    content: ''
-                    position: absolute
-                    top: 50%
-                    translate: 0 -50%
-                    width: 200px
-                    height: 1px
-                    background: #ECECEC
+                @include before(linear-gradient(0deg, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.8) 100%))
+                @include after(linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.8) 100%))
                 &::before
-                    left: calc(100% + 12px)
-                &::after
-                    right: calc(100% + 12px)
-        .btm-social-wrp
-            display: flex
-            justify-content: center
-            align-items: center
-            gap: 25px
-            margin: 40px 0 0
-            > *
-                flex: 1
-                max-width: 100%
-            .btn
-                border-radius: 5px
-            svg
-                width: 20px
-                height: 20px
-        // Otp Form
-        .back-to-login
-            display: flex
-            align-items: center
-            gap: 6px
-            color: $secondary
-        .otp-verify-wrap
-            padding-top: 30px
-            .message
-                font-weight: 400 
-                font-size: 16px
-                color: $text
-                text-align: center
-                span
-                    font-weight: 500 
-                    display: block
-                    font-size: 16px
-                    margin-top: 3px                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
-            .otp_wrap
-                position: relative
-                padding: 0
-                .otpInput
-                    padding: 50px 0 40px
-                    max-width: 230px
-                    margin: 0 auto
-                    @include flex
-                    gap: 10px
-                    input
-                        flex: 1
-                        height: 40px
-                        width: 100%
-                        border: none
-                        @include font(500)
-                        border: 1px solid #D9D9D9
-                        border-radius: 5px  
-                        text-align: center
-                        &:focus
-                            outline: none
-                .enter_new 
-                    margin-bottom: 35px
-                    .form-group-login
-                        &::before
-                            display: none
-                .otp-error
-                    color: red
+                    z-index: 1
+                figure
+                    position: relative
+                    width: 100%
+                    height: 100%
+                    line-height: 0
+                    img
+                        position: absolute
+                        inset: 0
+                        opacity: 0
+                        &.active
+                            opacity: 1
+                .heading
+                    max-width: 330px
                     position: absolute
-                    font-size: 14px
-                    bottom: 10px
-                    left: 0
-                    right: 0
+                    top: 40px
+                    left: 40px
+                    z-index: 1
+                    @include media(991)
+                        left: 25px
+                    h3
+                        font-size: 32px
+                        color: $white
+                        @include media(1280)
+                            font-size: 28px
+                        @include media(991)
+                            font-size: 24px
+                .counter_wrap
+                    position: absolute
+                    bottom: 40px
+                    left: 40px
+                    display: flex
+                    align-items: center
+                    z-index: 1
+                    @include media(991)
+                        left: 25px
+                    .count_col
+                        padding: 0 32px
+                        @include media(1280)
+                            padding: 0 20px
+                        @include media(991)
+                            padding: 0 10px
+                        &:first-child
+                            padding-left: 0
+                        &:last-child
+                            padding-right: 0
+                        &:not(:last-child)
+                            border-right: 1px solid #FFFFFF33
+                        h6
+                            font-weight: 600 
+                            font-size: 24px
+                            color: $white
+                            @include media(991)
+                                font-size: 20px
+                        p
+                            margin-top: 2px
+                            color: #F9F2EAB2
+                            @include media(991)
+                                font-size: 14px
+        .colB
+            flex: 0 1 45%
+            max-width: 45%
+            width: 100%
+            @include media(991)
+                flex: 0 1 50%
+                max-width: 50%
+            @include media(991)
+                flex: 0 1 100%
+                max-width: 100%
+            .login_wrapper, .signup_wrapper, .otp_verify_wrapper
+                display: none
+                &.active
+                    display: block
+            .login_wrapper
+                height: 100%
+                padding: 55px 55px 40px
+                @include media(1280)
+                    padding: 45px 30px 40px
+                @include media(991)
+                    padding: 40px 25px 30px
+                @include media(768)
+                    padding: 40px 40px 30px
+                @include media(540)
+                    padding: 40px 25px 30px
+                .title
                     text-align: center
-            .btn 
-                margin: 0 auto
-                --padding: 30px
-                --height: 38px
+                    margin-bottom: 25px
+                    .icon
+                        width: 200px
+                        line-height: 0
+                        margin: 0 auto 25px
+                        @include media(768)
+                            margin: 0 auto 15px
+                    h3
+                        color: $text
+                        font-size: 20px
+                        font-weight: 600
+                        line-height: 1.2
+            .form-group-login
+                border-bottom: 1px solid $text
+                display: flex
+                gap: 10px
+                position: relative
+                align-items: center
+                label 
+                    line-height: 1
+                    .mobile, .email
+                        display: inline-block
+                        width: 20px
+                        height: 20px
+                        display: none
+                        &.active
+                            display: block
+                .mobile-input,.dial-code
+                    border: none
+                    width: 100%
+                    height: 42px
+                    color: $black
+                    &:focus
+                        outline: none
+                .dial-code
+                    flex: 0
+                    min-width: 20px
+                    caret-color: transparent
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    svg
+                        width: 100%
+                        height: auto
+                .mobile-input
+                    flex: 1
+                    font-size: 14px
+            .new
+                text-align: center
+                margin-bottom: 30px
+                font-size: 14px
+                font-weight: 400
+                button
+                    color: $primary
+            .submitBtn
+                width: 100%
+                margin: 40px 0 20px
+                max-width: 100%
+                text-transform: uppercase
+            .sign_desc
+                text-align: center
+                font-size: 14px
+                font-weight: 400
+                margin-bottom: 25px
+                button, a
+                    color: $primary
+                    &:hover
+                        text-decoration: underline
+            .split-sec
+                overflow: hidden
+                p
+                    text-align: center
+                    position: relative
+                    width: fit-content
+                    margin: 0 auto
+                    color: $text
+                    @include font(500)
+                    &::before,&::after
+                        content: ''
+                        position: absolute
+                        top: 50%
+                        translate: 0 -50%
+                        width: 200px
+                        height: 1px
+                        background: #ECECEC
+                    &::before
+                        left: calc(100% + 12px)
+                    &::after
+                        right: calc(100% + 12px)
+            .btm-social-wrp
+                display: flex
+                align-items: center
+                gap: 0 30px
+                margin-top: 40px
+                @include media(991) 
+                    margin-top: 35px
+                @include media(768)
+                    gap: 25px
+                .btn
+                    background-color: transparent
+                    border: 1px solid $text
+                    max-width: 100%
+                    color: $text
+                    font-weight: 400
+                    text-transform: uppercase
+                    font-size: 14px
+                    &:hover
+                        border-color: $primary
+                        color: $white
+                        background-color: var(--primary)
+                        svg
+                            path
+                                fill: $white
+                    svg
+                        path
+                            fill: $text
+                > *
+                    flex: 1
+                svg
+                    display: block
+                    width: 18px
+                    height: 18px
             .register
                 text-align: center
                 color: $text
-                @include font(400)
-                margin-top: 20px
+                margin-top: 46px
+                @include media(540)
+                    margin-top: 35px
                 .reg-btn
-                    color: $secondary
-                    margin-left: 5px
+                    color: $primary
+                    font-weight: bold
+            .signup_wrapper
+                height: 100%
+                padding: 55px 40px 40px
+                .title
+                    text-align: center
+                    margin-bottom: 40px 
+                    h3
+                        font-size: 24px
+                        font-weight: 600
+                .tab-nav
+                    position: relative
+                    width: 100%
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    border-bottom: 1px solid #E6E6E6
+                    margin-bottom: 30px
+                    &:has(li.active)
+                        &::before
+                            opacity: 1
+                    &:has(li:last-child.active)
+                        &::before
+                            left: 50%
+                    &::before
+                        content: ""
+                        position: absolute
+                        left: 0
+                        width: 50%
+                        height: 2px
+                        background: $primary
+                        transition: .5s ease
+                        bottom: -1px
+                        opacity: 0
+                    li
+                        flex: 1
+                        padding: 0 20px 10px
+                        text-align: center
+                        cursor: pointer
+                        &.active
+                            .icon, p
+                                color: $primary
+
+                        .icon
+                            width: 30px
+                            height: 30px
+                            margin: 0 auto 5px
+                            color: #66666699
+                            svg
+                                width: 100%
+                                height: 100%
+                                path
+                                    stroke: currentColor
+                        p
+                            color: #66666699
+                            font-weight: 500
+                            transition: .5s ease
+                .form
+                    --labelfontbefore: 14px
+                    --item: 2
+                    --gaplr: 26px
+                    --borderafter: var(--secondary)
+                    // --gaptb: 24px
+                    .form-group
+                        display: flex
+                        align-items: center
+                        gap: 8px
+                        font-size: 14px
+                        .icon
+                            flex: 0 1 auto
+                            width: 20px
+                            height: 20px
+                            color: $secondary
+                            svg
+                                width: 100%
+                                height: 100%
+                        .form-control
+                            flex: 1
+                            &.has-icon
+                                // --iconurl: url(../../../icon/header/breifcase.svg)
+                                --iconsize: 20px
+                .tabs[data-tab="vendor"]
+                    .btn
+                        margin: 20px 0
+            .otp_verify_wrapper
+                height: 100%
+                padding: 70px 40px 40px
+                @include media(991) 
+                    padding: 50px 30px 40px
+                @include media(768)
+                    padding: 50px 50px 40px
+                @include media(540)
+                    padding: 50px 30px 40px
+                .back-to-login
+                    display: inline-flex
+                    align-items: center
+                    gap: 0 8px
+                    color: $primary
+                    @include font(500)
+                    &:hover
+                        color: $primary
+                    img
+                        width: 13px
+                        transform: rotate(90deg)
+                .main_wrapper
+                    padding-top: 3rem
+                    .txtVr
+                        font-size: 18px
+                        color: $text
+                        text-align: center
+                        span
+                            display: block
+                            font-size: 16px
+                            margin-top: 5px
+                            font-weight: 500
+                            color: $primary
+                    .enter-nm-erww
+                        margin-top: 1rem
+                        margin-bottom: 3rem
+                    .cojm-wrap
+                        position: relative
+                        .otp-error-ozrj
+                            color: red
+                            position: absolute
+                            font-size: 14px
+                            bottom: 20px
+                            left: 0
+                            right: 0
+                            text-align: center
+                    .verify-button
+                        width: 100%
+                        text-align: center
+                        a
+                            text-transform: uppercase
+                            margin: 0 auto
+                    .enter_new
+                        margin-bottom: 40px
+                        .form-group-login
+                            &::before
+                                display: none
+                    .otpInput
+                        padding: 50px 0 60px
+                        max-width: 230px
+                        margin: 0 auto
+                        @include flex
+                        gap: 0 21px
+                        input
+                            flex: 1
+                            height: 40px
+                            width: 100%
+                            border: none
+                            @include font(500)
+                            border: 1px solid #D9D9D9
+                            border-radius: 5px
+                            text-align: center
+                            &:focus
+                                outline: none
 
 
 .enquire-pop
